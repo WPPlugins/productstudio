@@ -1,0 +1,52 @@
+/*
+ * Mapped product pages. Hides the theme gallery, title, price, and native
+ * add-to-cart so the ProductStudio customizer is the product. Header, nav,
+ * breadcrumbs, footer, tabs, and related products are left alone.
+ */
+body.productstudio-replace-product-ui .woocommerce-product-gallery,
+body.productstudio-replace-product-ui .wp-block-woocommerce-product-image-gallery,
+body.productstudio-replace-product-ui .woocommerce div.product div.images,
+body.productstudio-replace-product-ui.single-product .product_title,
+body.productstudio-replace-product-ui.single-product .wp-block-post-title,
+body.productstudio-replace-product-ui .wp-block-woocommerce-single-product .wp-block-post-title,
+body.productstudio-replace-product-ui.single-product .summary .price,
+body.productstudio-replace-product-ui.single-product .wp-block-woocommerce-product-price,
+body.productstudio-replace-product-ui .woocommerce-product-details__short-description,
+body.productstudio-replace-product-ui.single-product .wp-block-post-excerpt,
+body.productstudio-replace-product-ui .product_meta,
+body.productstudio-replace-product-ui .wp-block-woocommerce-product-meta,
+body.productstudio-replace-product-ui .wc-block-components-quantity-selector,
+body.productstudio-replace-product-ui .wp-block-column:has(.woocommerce-product-gallery):not(:has(.productstudio-designer)),
+body.productstudio-replace-product-ui .wp-block-column:has(.wp-block-woocommerce-product-image-gallery):not(:has(.productstudio-designer)),
+body.productstudio-replace-product-ui form.cart {
+  display: none !important;
+}
+
+body.productstudio-replace-product-ui .wp-block-woocommerce-add-to-cart-form,
+body.productstudio-replace-product-ui .wp-block-woocommerce-add-to-cart-with-options {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+body.productstudio-replace-product-ui .productstudio-reopen,
+body.productstudio-replace-product-ui .productstudio-designer,
+body.productstudio-replace-product-ui .productstudio-designer-frame {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  clear: both;
+}
+
+body.productstudio-replace-product-ui.single-product div.product,
+body.productstudio-replace-product-ui.single-product div.product .summary,
+body.productstudio-replace-product-ui .woocommerce div.product div.summary,
+body.productstudio-replace-product-ui .wp-block-columns,
+body.productstudio-replace-product-ui .wp-block-column {
+  float: none;
+  width: 100%;
+  max-width: 100%;
+  flex-basis: 100%;
+}
